@@ -1,3 +1,5 @@
+CLEARREG
+CLEARRAM
 REMOVESCR
 PAUSE
 I
@@ -456,7 +458,7 @@ I
 13
 I
 5
-;печатает номер версии (V3.2)
+;печатает номер версии (V3.3)
 DRAW
 I
 35
@@ -484,7 +486,7 @@ I
 I
 13
 I
-31
+32
 PLAYSND
 I
 1
@@ -557,6 +559,14 @@ I
 JE
 LIN
 LOADFNT3
+CMP
+INP
+75
+I
+1
+JE
+LIN
+LOADFNT4
 JMP
 LIN
 CHECK
@@ -621,6 +631,16 @@ I
 1
 LDSEGLIST
 SEGLISTDAVID-EXT.txt
+JMP
+LIN
+SOFT
+LOADFNT4:
+REMOVESCR
+PAUSE
+I
+1
+LDSEGLIST
+imagelist.txt
 JMP
 LIN
 SOFT
