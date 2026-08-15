@@ -1232,7 +1232,9 @@ RENDER
 
 ENTERED?:
 ;ожидает ввода клавиши enter для перезапуска программы
-RENDER
+PAUSE
+I
+4
 CMP
 INP
 13

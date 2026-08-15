@@ -1,9 +1,7 @@
 CLEARREG
 CLEARRAM
 REMOVESCR
-PAUSE
-I
-1
+RENDER
 LDSEGLIST
 SEGLIST.txt
 ADDSND
@@ -458,7 +456,7 @@ I
 13
 I
 5
-;печатает номер версии (V3.3)
+;печатает номер версии (V3.4)
 DRAW
 I
 35
@@ -486,7 +484,7 @@ I
 I
 13
 I
-32
+33
 PLAYSND
 I
 1
@@ -497,7 +495,9 @@ I
 LDPROGLIST
 PROGLIST.txt
 CHECK:
-RENDER
+PAUSE
+I
+4
 CMP
 INP
 27
