@@ -1,0 +1,3 @@
+[submodule "Resources/BIOSES/BASIC"]
+	path = Resources/BIOSES/BASIC
+	url = https://github.com/Caleneen/BASIC-for-NCVASM
