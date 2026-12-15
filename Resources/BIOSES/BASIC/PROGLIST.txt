@@ -1,5 +1,0 @@
-Tron.txt
-Snake.txt
-TrianglesCode.txt
-fontcheck.txt
-PIANO.txt
