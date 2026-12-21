@@ -175,6 +175,7 @@
 175 - Next Track
 176 - Previous Track
 177 - Stop Media
+178 - Volume Up
 179 - Play/Pause Media
 180 - Start Mail
 181 - Select Media
@@ -207,14 +208,14 @@
 208 - Gamepad View/Back
 209 - Gamepad Left Thumbstick
 210 - Gamepad Right Thumbstick
-211 - Gamepad Left Thumbctick up
-212 - Gamepad Left Thumbctick down
-213 - Gamepad Left Thumbctick right
-214 - Gamepad Left Thumbctick left
-215 - Gamepad Right Thumbctick up
-216 - Gamepad Right Thumbctick down
-217 - Gamepad Right Thumbctick right
-218 - Gamepad Right Thumbctick left
+211 - Gamepad Left Thumbstick up
+212 - Gamepad Left Thumbstick down
+213 - Gamepad Left Thumbstick right
+214 - Gamepad Left Thumbstick left
+215 - Gamepad Right Thumbstick up
+216 - Gamepad Right Thumbstick down
+217 - Gamepad Right Thumbstick right
+218 - Gamepad Right Thumbstick left
 219 - [{
 220 - \|
 221 - ]}
